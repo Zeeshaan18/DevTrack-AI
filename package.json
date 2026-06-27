@@ -1,0 +1,16 @@
+{
+  "name": "devtrack-ai",
+  "version": "1.0.0",
+  "description": "DevTrack AI - Modern Full-Stack MERN Developer Portfolio, Project & Career Tracking Platform",
+  "main": "server/server.js",
+  "scripts": {
+    "postinstall": "npm run install-server && npm run install-client",
+    "install-server": "cd server && npm install --legacy-peer-deps",
+    "install-client": "cd client && npm install --legacy-peer-deps",
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "start": "node server/server.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
